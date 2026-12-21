@@ -1,0 +1,78 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f5f9;
+    color: #333;
+}
+
+
+h2 {
+    color: #2563eb;
+    font-weight: bold;
+}
+
+
+h4 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+
+form {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+label {
+    font-weight: bold;
+}
+
+
+.form-control {
+    border-radius: 5px;
+}
+
+
+.btn {
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+
+#studentContainer {
+    margin-top: 10px;
+}
+
+
+#studentContainer li {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+}
+
+
+#studentContainer h5 {
+    color: #2563eb;
+    font-weight: bold;
+}
+
+
+#studentContainer p {
+    margin-bottom: 8px;
+}
+
+
+#studentContainer button {
+    margin-right: 5px;
+}
